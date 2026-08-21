@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,500;0,600;0,800;1,700&family=Poppins:wght@400;500;600;800&family=Roboto+Mono:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cambo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cambo&family=Rambla:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+/* font-family: 'Open Sans', sans-serif;
+font-family: 'Permanent Marker', cursive;
+font-family: 'Poppins', sans-serif;
+font-family: 'Protest Riot', sans-serif;
+font-family: "Cambo", serif;
+  font-weight: 400;
+  font-style: normal;
+font-family: 'Roboto Mono', monospace; 
+ font-family: "Rambla", sans-serif;
+ */
+
+.top__bar{
+  background:#002147;
+  padding: 5px;
+}
+
+
+.top_bar_container ul li a i{
+    font-size: 20px;
+    color: #ffffff;
+    margin-right: 20px;
+    margin-top: 10px;
+    text-align: center;
+    transform: 0.3s ease;
+    
+}
+
+.top_bar_container ul li a i:hover{
+    color: #FFAE6A !important;
+}
+
+
+.top_bar_container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.details__top a{
+    font-family: "Poppins",sans-serif;
+    font-size: 15px;
+}
+
+.details__top a:hover{
+    color: #fff !important;
+}
+
+.right_top_bar a{
+    font-family: 'Poppins',sans-serif;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+
+.right_top_bar a:hover{
+    color: #fff !important;
+}
+
+.right_top_bar{
+    display: flex;
+}
+
+
+.top_headun_con {
+    background-color: #625aac;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+}
+
+.top_head_container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+ @media (max-width: 500px) {
+   .top__bar ul li a i{
+   display: none;
+}
+
+    
+  }

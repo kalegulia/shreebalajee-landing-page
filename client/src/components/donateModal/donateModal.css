@@ -1,0 +1,161 @@
+.dm-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 16px;
+    backdrop-filter: blur(4px);
+}
+
+.dm-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px 28px;
+    width: 100%;
+    max-width: 440px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+    animation: dm-slide-in 0.3s ease;
+}
+
+@keyframes dm-slide-in {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.dm-close {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #888;
+    line-height: 1;
+}
+
+.dm-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.dm-heart { font-size: 32px; }
+
+.dm-header h2 {
+    margin: 8px 0 4px;
+    font-size: 22px;
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+.dm-header p {
+    color: #888;
+    font-size: 14px;
+    margin: 0;
+}
+
+.dm-field {
+    margin-bottom: 16px;
+}
+
+.dm-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+.dm-field input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.dm-field input:focus {
+    border-color: #f5a623;
+}
+
+.dm-error {
+    color: #e53935;
+    font-size: 12px;
+    margin-top: 4px;
+    display: block;
+}
+
+.dm-quick-amounts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.dm-quick-btn {
+    padding: 6px 14px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 20px;
+    background: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 500;
+}
+
+.dm-quick-btn:hover,
+.dm-quick-btn.active {
+    background: #f5a623;
+    border-color: #f5a623;
+    color: #fff;
+}
+
+.dm-submit {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #f5a623, #e8920f);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: opacity 0.2s;
+}
+
+.dm-submit:hover { opacity: 0.9; }
+
+.dm-row {
+    display: flex;
+    gap: 12px;
+}
+
+.dm-row .dm-field {
+    flex: 1;
+}
+
+.dm-field select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background: #fff;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.dm-field select:focus {
+    border-color: #f5a623;
+}

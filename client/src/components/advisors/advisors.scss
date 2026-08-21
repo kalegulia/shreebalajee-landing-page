@@ -1,0 +1,237 @@
+@import "../../App.scss";
+
+.advisors-section {
+  padding: 80px 20px;
+  // background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%);
+  background: url("../../assets/banner2.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+
+  @include mobile {
+    padding: 60px 15px;
+  }
+
+  .advisors-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    .advisors-header {
+      text-align: center;
+      margin-bottom: 50px;
+      animation: fadeInDown 1s ease-out;
+      // display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      background: rgba(0, 0, 0, 0.438);
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-radius: 20px;
+      padding: 10px 20px;
+      margin: 0 auto 40px;
+      backdrop-filter: blur(10px);
+      animation: fadeInDown 1s ease-out;
+      max-width: 800px;
+
+      @include mobile {
+        margin-bottom: 35px;
+      }
+
+      .advisors-title {
+        font-size: 38px;
+        // font-weight: 900;
+        color: #01ff54;
+        // margin-bottom: 15px;
+        text-shadow: 1px 2px 2px black;
+        font-family: "Konkhmer Sleokchher", system-ui;
+        font-weight: 700;
+        font-style: normal;
+
+        @include mobile {
+          font-size: 32px;
+          text-shadow: 1px 2px 2px black;
+        }
+      }
+
+      .title-line {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+        display: block;
+        margin: 0 auto 5px;
+        filter: drop-shadow(5px 2px 5px rgba(0, 0, 0, 0.5));
+
+        @include mobile {
+          max-width: 380px;
+          margin-bottom: 15px;
+        }
+      }
+
+      .advisors-subtitle {
+        font-size: 18px;
+        color: rgb(255, 255, 255);
+        margin: 0;
+        text-shadow: 1px 2px 2px black;
+
+        @include mobile {
+          font-size: 15px;
+        }
+      }
+    }
+
+    .advisors-swiper {
+      padding: 20px;
+      // animation: fadeInUp 1s ease-out 0.3s both;
+
+      @include mobile {
+        padding-bottom: 50px;
+      }
+
+      .swiper-button-next,
+      .swiper-button-prev {
+        color: #01ff54;
+        background: rgba(0, 0, 0, 0.5);
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+
+        &::after {
+          font-size: 20px;
+        }
+
+        @include mobile {
+          width: 35px;
+          height: 35px;
+
+          &::after {
+            font-size: 16px;
+          }
+        }
+      }
+
+      .swiper-pagination {
+        @include mobile {
+          bottom: 15px !important;
+        }
+      }
+
+      .swiper-pagination-bullet {
+        background: rgba(255, 255, 255, 0.5);
+        width: 12px;
+        height: 12px;
+        opacity: 1;
+      }
+
+      .swiper-pagination-bullet-active {
+        background: #01ff54;
+        width: 30px;
+        border-radius: 6px;
+      }
+
+      .advisor-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        border-radius: 20px;
+        overflow: hidden;
+        height: 100%;
+        transition: all 0.3s ease;
+        // box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+        &:hover {
+          transform: translateY(-8px);
+          border-color: #FFD700;
+          box-shadow: 0 15px 40px rgba(255, 215, 0, 0.3);
+        }
+
+        .advisor-image-wrapper {
+          width: 100%;
+          height: 280px;
+          overflow: hidden;
+
+          @include mobile {
+            height: 250px;
+          }
+
+          .advisor-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+          }
+        }
+
+        &:hover .advisor-image {
+          transform: scale(1.05);
+        }
+
+        .advisor-content {
+          padding: 25px;
+          background: rgba(0, 0, 0, 0.6);
+          height: 100%;
+
+          @include mobile {
+            padding: 20px;
+          }
+
+          .advisor-description {
+            font-size: 14px;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 15px;
+            min-height: 80px;
+
+            @include mobile {
+              font-size: 13px;
+              min-height: auto;
+            }
+          }
+
+          .advisor-name {
+            font-size: 22px;
+            font-weight: 700;
+            color: #FFD700;
+            margin-bottom: 5px;
+
+            @include mobile {
+              font-size: 20px;
+            }
+          }
+
+          .advisor-title {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.7);
+            margin: 0;
+
+            @include mobile {
+              font-size: 14px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @keyframes fadeInDown {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

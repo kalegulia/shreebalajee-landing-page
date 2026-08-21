@@ -1,0 +1,309 @@
+@import "../../App.scss";
+
+.banner-carousel {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: url('../../assets/banner.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  
+  @include mobile {
+    height: 75vh;
+  }
+    //  @media (max-width: 768px) {
+    //     height: 50vh;
+    //   }
+@media (min-width: 710px) and (max-width: 768px) {
+   height: 65vh;
+}
+@media (min-width: 664px) and (max-width: 710px) {
+   height: 60vh !important;
+}
+@media (min-width: 500px) and (max-width: 644px) {
+   height: 55vh;
+}
+@media (min-width: 395px) and (max-width: 525px) {
+   height: 85vh;
+}
+@media (min-width: 315px) and (max-width: 395px) {
+   height: 78vh;
+}
+@media (min-width: 260px) and (max-width: 320px) {
+   height: 69vh;
+}
+      
+
+  .slide {
+    width: 100%;
+    min-height: 90vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @include mobile {
+      min-height: 75vh;
+    }
+  }
+
+  .charity-slide-new {
+    margin-top: 100px;
+    padding: 30px;
+  
+    .banner-full-image {
+      width: 100%;
+      height: 80vh;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+
+      @media (min-width: 710px) and (max-width: 768px) {
+         margin-top:-20rem;
+         height: 100vh;
+       }
+
+      @media (min-width: 664px) and (max-width: 710px) {
+         margin-top:-16rem;
+         height: 100vh;
+       }
+      @media (min-width: 500px) and (max-width: 664px) {
+         margin-top:-20rem;
+         height: 100vh;
+       }
+
+    }
+
+    .banner-desktop-image {
+      display: block;
+
+      @media (max-width: 500px) {
+        display: none;
+      }
+    }
+
+    .banner-mobile-image {
+      display: none;
+
+      @media (max-width: 500px) {
+        display: block;
+      }
+       @media (min-width: 395px) and (max-width: 525px) {
+            margin-top:-5.2rem;
+              height: 80vh;
+              width: 58vh;
+          
+      }
+    @media (min-width: 315px) and (max-width: 395px) {
+       margin-top:-7rem;
+        height: 80vh;
+        width: 52vh;
+    }
+    @media (min-width: 260px) and (max-width: 320px) {
+       margin-top:-13rem;
+        height: 100vh;
+        width: 44vh;
+    }
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+  // Fixed Donate Button
+  .fixed-donate-button {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    transition: opacity 0.5s ease, visibility 0.5s ease, transform 0.5s ease;
+
+    &.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    &.hidden {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateX(-50%) translateY(100px);
+    }
+
+    @include mobile {
+      bottom: 20px;
+    }
+
+    @media (max-width: 425px) {
+      bottom: 15px;
+    }
+
+    @media (max-width: 375px) {
+      bottom: 12px;
+    }
+
+    @media (max-width: 320px) {
+      bottom: 10px;
+    }
+
+    a {
+      display: inline-block;
+      width: 250px;
+      background-color: #ff9204;
+      text-align: center;
+      font-weight: 700;
+      padding: 18px 0;
+      color: white;
+      text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.815);
+      font-size: 32px;
+      text-decoration: none;
+      border-radius: 50px;
+      
+      transition: all 0.3s ease;
+
+      @include mobile {
+        width: 140px;
+        font-size: 13px;
+        padding: 11px 0;
+      }
+
+      @media (max-width: 425px) {
+        width: 130px;
+        font-size: 12px;
+        padding: 10px 0;
+      }
+
+      @media (max-width: 375px) {
+        width: 120px;
+        font-size: 11px;
+        padding: 9px 0;
+      }
+
+      @media (max-width: 320px) {
+        width: 110px;
+        font-size: 10px;
+        padding: 8px 0;
+      }
+
+      &:hover {
+        background-color: #0d5299;
+        transform: translateY(-2px);
+       box-shadow: 0 4px 10px rgb(255, 136, 0);
+      }
+
+      &:active {
+        transform: translateY(0);
+      }
+    }
+  }
+
+  // Animations
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  // Social Rail
+  .social-rail {
+    position: fixed;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 999;
+
+    @media (max-width: 500px) {
+      top: 10px;
+      right: 50%;
+      transform: translateX(50%);
+      flex-direction: row;
+      gap: 15px;
+      z-index: 99999;
+    }
+
+    @media (max-width: 425px) {
+      top: 10px;
+      gap: 12px;
+    }
+
+    @media (max-width: 375px) {
+      top: 10px;
+      gap: 10px;
+    }
+
+    @media (max-width: 320px) {
+      top: 10px;
+      gap: 8px;
+    }
+
+    .social-rail__btn {
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      border-radius: 10px;
+      transition: all 0.3s ease;
+
+      @media (max-width: 425px) {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+        border-radius: 8px;
+      }
+
+      @media (max-width: 375px) {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+      }
+
+      @media (max-width: 320px) {
+        width: 32px;
+        height: 32px;
+        font-size: 13px;
+        border-radius: 6px;
+      }
+
+      &:hover {
+        transform: translateX(-5px);
+      }
+
+      &--fb {
+        background: #1877f2;
+      }
+
+      &--wa {
+        background: #25D366;
+      }
+
+      &--int {
+        background: linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d);
+      }
+
+      &--yt {
+        background: #ff0000;
+      }
+    }
+  }
+}

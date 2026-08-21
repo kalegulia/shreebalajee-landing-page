@@ -1,0 +1,167 @@
+@import "../../App.scss";
+
+.journey-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+  position: relative;
+
+  @include mobile {
+    padding: 20px 15px;
+  }
+
+  .journey-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    .journey-header {
+      text-align: center;
+      margin-bottom: 50px;
+      animation: fadeInDown 1s ease-out;
+
+      @include mobile {
+        margin-bottom: 35px;
+      }
+
+      .journey-title {
+        font-size: 48px;
+        font-weight: 900;
+        color: #000000;
+        margin-bottom: 15px;
+        // font-family: "Konkhmer Sleokchher", system-ui;
+        // font-weight: 700;
+        // font-style: normal;
+// text-shadow: 1px 4px 2px black;
+        @include mobile {
+          font-size: 25px;
+        }
+      }
+
+      .title-line {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        // display: block;
+        margin: 0 auto 20px;
+filter: drop-shadow(5px 5px 5px rgba(0, 0, 0, 0.5));
+        @include mobile {
+          max-width: 350px;
+          margin-bottom: 15px;
+        }
+      }
+
+      .journey-subtitle {
+        font-size: 20px;
+        color: rgba(0, 0, 0, 0.8);
+        margin: 0;
+// text-shadow: 1px 3px 2px black;
+        @include mobile {
+          font-size: 15px;
+        }
+      }
+    }
+
+    .journey-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      animation: fadeInUp 1s ease-out 0.3s both;
+
+      @include mobile {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .journey-card {
+        position: relative;
+        border-radius: 15px;
+        overflow: hidden;
+        border: 3px solid rgba(255, 255, 255, 0.575);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        transition: all 0.3s ease;
+        cursor: pointer;
+
+        &:hover {
+          transform: translateY(-8px);
+          // border-color: #01ff54;
+          // box-shadow: 0 15px 40px rgba(0, 255, 0, 0.4);
+
+          .journey-overlay {
+            background: rgba(0, 0, 0, 0.7);
+          }
+
+          .journey-card-title {
+            transform: translateY(0);
+            opacity: 1;
+          }
+        }
+
+        .journey-image {
+          width: 100%;
+          height: 280px;
+          object-fit: cover;
+          display: block;
+          transition: transform 0.3s ease;
+
+          @include mobile {
+            height: 220px;
+          }
+        }
+
+        &:hover .journey-image {
+          transform: scale(1.05);
+        }
+
+        .journey-overlay {
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+          padding: 20px;
+          transition: all 0.3s ease;
+
+          @include mobile {
+            padding: 15px;
+          }
+
+          .journey-card-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #01ff54;
+            margin: 0;
+            text-align: center;
+            transform: translateY(10px);
+            opacity: 0.9;
+            transition: all 0.3s ease;
+
+            @include mobile {
+              font-size: 16px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @keyframes fadeInDown {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

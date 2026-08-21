@@ -1,0 +1,322 @@
+@import "../../App.scss";
+
+.about-section {
+  padding: 80px 20px;
+  // background: linear-gradient(135deg, rgba(255, 182, 193, 0.3) 0%, rgba(173, 216, 230, 0.3) 100%);
+  background: url("../../assets/banner3.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+
+  @include mobile {
+    padding: 60px 15px !important;
+  }
+
+  .about-wrapper {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    .org-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      background: rgba(0, 0, 0, 0.438);
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-radius: 20px;
+      padding: 10px 20px;
+      margin: 0 auto 40px;
+      backdrop-filter: blur(10px);
+      animation: fadeInDown 1s ease-out;
+      max-width: 900px;
+      
+      @include mobile {
+        padding: 10px 25px;
+        gap: 15px;
+        margin-bottom: 30px;
+      }
+
+      .org-logo {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: 3px solid #fff;
+
+        @include mobile {
+          width:40px;
+          height:40px;
+        }
+      }
+
+      .title-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+     
+        .org-title {
+          font-size: 58px;
+          // font-weight: 900;
+          color: #fff;
+          margin: 0;
+           font-family: "Konkhmer Sleokchher", system-ui;
+        font-weight: 700;
+        font-style: normal;
+         text-shadow: 1px 5px 3px black;
+          @include mobile {
+            font-size: 25px;
+          }
+        }
+
+        .title-line {
+          width: 100%;
+          max-width: 600px;
+          height: auto;
+          display: block;
+
+          @include mobile {
+            max-width: 250px;
+          }
+        }
+      }
+    }
+
+    .about-container {
+      background: rgba(0, 0, 0, 0.7);
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-radius: 30px;
+      padding: 20px;
+      padding-top: 20px;
+      padding-left: 20px;
+      padding-right: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+      animation: fadeInUp 1s ease-out 0.3s both;
+
+      @include mobile {
+        padding: 30px 20px;
+        border-radius: 20px;
+      }
+
+      @media (max-width: 425px) {
+        background: none;
+        border: none;
+        padding: 0;
+        box-shadow: none;
+        backdrop-filter: none;
+      }
+
+      .title-section {
+        text-align: center;
+        margin-bottom: 40px;
+text-shadow: 1px 5px 3px black;
+        @include mobile {
+          margin-bottom: 25px;
+        }
+
+        @media (max-width: 425px) {
+          display: none;
+        }
+
+        .about-title {
+          font-size: 48px;
+          // font-weight: 900;
+          color: #fff;
+          margin-bottom: 15px;
+ font-family: "Konkhmer Sleokchher", system-ui;
+        font-weight: 700;
+        font-style: normal;
+          @include mobile {
+            font-size: 32px;
+            margin-bottom: 10px;
+          }
+        }
+
+        .about-line {
+          width: 100%;
+          max-width: 250px;
+          height: auto;
+          display: block;
+          margin: 0 auto;
+
+          @include mobile {
+            max-width: 200px;
+          }
+        }
+      }
+
+      .about-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        // gap: 50px;
+        align-items: center;
+
+        @include mobile {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .about-left {
+          animation: slideInLeft 1s ease-out 0.5s both;
+
+          @media (max-width: 425px) {
+            display: none;
+          }
+
+          .about-intro {
+            font-size: 23px;
+            line-height: 1.8;
+            color: #fff;
+            margin-bottom: 25px;
+            margin-top:-40px;
+
+            @include mobile {
+              font-size: 16px;
+            }
+
+            .org-name {
+              color: #01ff54;
+              font-weight: 700;
+              font-size: 32px;
+
+              @include mobile {
+                font-size: 18px;
+              }
+            }
+
+            .highlight-green {
+              color: #01ff54;
+              font-weight: 700;
+            }
+          }
+
+          .about-description {
+            font-size: 23px;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.9);
+
+            @include mobile {
+              font-size: 15px;
+            }
+
+            .highlight-green {
+              color: #01ff54;
+              font-weight: 700;
+            }
+          }
+        }
+
+        .about-right {
+          animation: slideInRight 1s ease-out 0.5s both;
+
+          .about-image-wrapper {
+            border-radius: 25px;
+            // overflow: hidden;
+            // border: 4px solid rgba(255, 255, 255, 0.3);
+            // box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            transition: all 0.3s ease;
+
+            // &:hover {
+            //   transform: scale(1.02);
+            //   box-shadow: 0 25px 70px rgba(0, 255, 136, 0.3);
+            //   border-color: rgba(0, 255, 136, 0.5);
+            // }
+
+            .about-image {
+              width: 100%;
+              height: 600px;
+              object-fit:contain;
+              margin-bottom: 20px;
+              display: block;
+
+              @media (max-width: 425px) {
+                display: none;
+              }
+            }
+
+            .about-image-mobile {
+              display: none;
+              width: 100%;
+              height: auto;
+              object-fit: contain;
+
+              @media (max-width: 425px) {
+                display: block;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @keyframes fadeInDown {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+         @media (max-width: 834px)  {
+            .title-wrapper {
+                 .org-title {
+                    font-size: 34px !important;
+                     font-weight: 500 !important;
+                  }
+                }
+              }
+         @media (max-width: 425px)  {
+            .title-wrapper {
+                 .org-title {
+                    font-size: 16px !important;
+                     font-weight: 500 !important;
+                     text-shadow: 1px 3px 3px black !important;
+                  }
+                }
+              }
+        //  @media (max-width: 635px)  {
+        //     .title-wrapper {
+        //          .org-title {
+        //             font-size: 30px !important;
+        //              font-weight: 500 !important;
+        //           }
+        //         }
+        //       }
+}

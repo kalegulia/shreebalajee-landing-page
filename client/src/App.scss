@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Content Protection CSS */
+body {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+img {
+  pointer-events: none;
+}
+
+body::after {
+  // content: "Shree Balajee Sansthan";
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  font-size: 60px;
+  opacity: 0.1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 9999;
+  color: #000;
+}
+
+html{
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+// section{
+//   height: 80vh;
+//   // scroll-snap-align: center;
+// }
+
+a{
+  text-decoration: none;
+}
+
+li{
+  list-style: none;
+}
+
+.gallery__container__fluid {
+  position: relative;
+  margin-top: 80px;
+
+}
+
+.team_container_fluid {
+  background-color: #F8F9FA;
+  margin-top: 60px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.contact__form__cont{
+  background-color: #F8F9FA;
+  padding-top: 40px;
+  padding-bottom: 20px;
+  margin-top: 50px;
+}
+
+// .map__container__fluid{
+//   // margin-top: 40px;
+// }
+
+
+.footer__container__main {
+  background-color: #1F242E;
+  padding-top: 60px;
+}
+
+@mixin mobile{
+  @media (max-width: 738px) {
+    @content;
+  }
+}
+
+
+@mixin tablet{
+  @media (max-width: 1024px) {
+    @content;
+  }
+}
+
+@mixin desktop{
+  @media (max-width: 1100px) {
+    @content;
+  }
+}

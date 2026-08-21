@@ -1,0 +1,134 @@
+.popular-courses {
+  padding: 60px 30px;
+  background: #F9F9F9;
+  text-align: center;
+
+  .section-header {
+    max-width: 900px;
+    margin: 0 auto 50px;
+    h2 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 15px;
+       font-family: 'Poppins',sans-serif;
+    }
+    p {
+      font-size: 16px;
+    //   font-weight: 500;
+      color: #3a3a3a;
+       font-family: 'Poppins',sans-serif;
+       text-align: center;
+    }
+  }
+
+  .course-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .price {
+      background: #f7f7f7;
+      padding: 10px 0;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .info {
+      padding: 20px;
+      text-align: left;
+
+      .teacher {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+
+        img {
+          width: 40px;
+          height: 40px;
+          border-radius: 50%;
+          margin-right: 10px;
+        }
+
+        h5 {
+          margin: 0;
+          font-size: 14px;
+          font-weight: bold;
+        }
+
+        span {
+          font-size: 12px;
+          color: #f4b400;
+        }
+      }
+
+      h4 {
+        font-size: 20px;
+        font-weight:700;
+        letter-spacing: 1px;
+        margin-bottom: 10px;
+        &:hover{
+            color: #f4b400;
+        }
+      }
+
+      p {
+        font-size: 13px;
+        color: #666;
+        margin-bottom: 15px;
+      }
+
+      .meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 15px;
+
+        div {
+          display: flex;
+          align-items: center;
+
+          img {
+            width: 100%;
+            height: 30px;
+
+            margin-right: 5px;
+          }
+
+          span {
+            font-size: 12px;
+            color: #555;
+          }
+        }
+      }
+
+      .enroll-btn {
+        background: #ffb606;
+        border: none;
+        padding: 8px 20px;
+        color: white;
+        border-radius: 30px;
+        font-weight: bold;
+        font-size: 13px;
+        cursor: pointer;
+        transition: 0.3s ease;
+
+        &:hover {
+          background: #e5a503;
+        }
+      }
+    }
+  }
+}

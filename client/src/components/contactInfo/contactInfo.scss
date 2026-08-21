@@ -1,0 +1,118 @@
+@import "../../App.scss";
+
+.contact-wrapper {
+  display: flex;
+  gap: 2rem;
+  padding: 5rem;
+  background: url("../../assets/banner3.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  align-items: flex-start;
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    padding: 3rem 2rem;
+  }
+
+  .contact-section {
+    display: flex;
+    gap: 2rem;
+    flex: 2;
+    flex-wrap: wrap;
+
+    @media (min-width: 1025px) {
+      flex-wrap: nowrap;
+    }
+
+    @media (max-width: 768px) {
+      gap: 1rem;
+    }
+
+    .contact-card {
+      border: 2px solid #868686;
+      background: rgba(0, 0, 0, 0.438);
+      padding: 1.5rem;
+      border-radius: 18px;
+      text-align: center;
+      flex: 1 1 calc(50% - 1rem);
+      min-width: calc(50% - 1rem);
+      min-height: 150px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.253);
+      transition: transform 0.3s ease;
+
+      @media (min-width: 1025px) {
+        flex: 1 1 calc(25% - 1.5rem);
+        min-width: 0;
+      }
+
+      @media (max-width: 768px) {
+        padding: 1.2rem;
+      }
+
+      &:hover {
+        transform: translateY(-5px);
+      }
+
+      .contact-icon {
+        font-size: 2.5rem;
+        color: #ffbf00;
+        margin-bottom: 0.6rem;
+
+        @media (max-width: 768px) {
+          font-size: 2rem;
+          margin-bottom: 0.5rem;
+        }
+      }
+
+      h4 {
+        font-weight: bold;
+        margin-bottom: 0.4rem;
+        color: #ffffff;
+        font-size: 1rem;
+
+        @media (max-width: 768px) {
+          font-size: 0.9rem;
+        }
+      }
+
+      p {
+        color: #ffffff;
+        font-size: 0.85rem;
+        line-height: 1.4;
+        word-break: break-word;
+        overflow-wrap: break-word;
+
+        @media (max-width: 768px) {
+          font-size: 0.75rem;
+        }
+      }
+    }
+  }
+
+  .map-section {
+    flex: 1 1 calc(25% - 1.5rem);
+    min-width: 0;
+    width: 150px;
+    height: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+    align-self: flex-start;
+    // box-shadow: 0 0 15px rgba(0, 0, 0, 0.253);
+
+    @media (max-width: 1024px) {
+      flex: 1 1 calc(50% - 1rem);
+      min-width: calc(50% - 1rem);
+    }
+    
+    @media (max-width: 768px) {
+      min-height: 300px;
+    }
+    
+    @media (max-width: 425px) {
+      min-height: 50px !important;
+    }
+  }
+}
